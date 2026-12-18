@@ -1,37 +1,24 @@
-# Olá, eu sou o Enrico Táfnes
+# Oi, eu sou o Enrico
 
-Estudante em fase final de **Sistemas de Informação** (FAM – Faculdade de Americana) com atuação prática em **Suporte Técnico N1 e Infraestrutura de TI**, focado em evolução contínua para **Infraestrutura Corporativa, Observabilidade, Cloud e DevOps**.
+Estou na reta final de Sistemas de Informação na FAM (Americana, SP) e trabalho hoje com suporte técnico N1 e infraestrutura de TI.
 
----
+No dia a dia lido com atendimento a usuários, redes, Active Directory, Windows e Linux (Samba). Por fora venho estudando Docker, monitoramento, Terraform e automação para migrar de suporte para Infraestrutura, Cloud e DevOps.
 
-### Áreas de Atuação e Interesse
-- **Infraestrutura e Suporte Técnico (N1/N2):** gestão e triagem de chamados, acesso remoto, manutenção de estações, backup e documentação de processos (fundamentos de ITIL).
-- **Redes e Servidores:** TCP/IP, DNS, DHCP, roteadores, switches, Active Directory (menor privilégio), Linux (CLI) e compartilhamento via Samba (SMB/CIFS).
-- **Cloud, Observabilidade e Automação:** Docker Compose, Prometheus, Grafana, Alertmanager, Terraform (AWS IaC), GitHub Actions (CI) e scripts em PowerShell/Bash.
-- **Desenvolvimento Web:** JavaScript, TypeScript, React e Redux Toolkit.
+## Com o que trabalho e estudo
 
----
+- **Sistemas e acessos:** Windows, Linux no terminal, Active Directory, Samba (SMB/CIFS)
+- **Redes:** TCP/IP, DNS, DHCP, switches, roteadores, Wi-Fi e diagnóstico (`ping`, `ipconfig`, `tracert`, `testparm`)
+- **Cloud, containers e monitoramento:** Docker, Docker Compose, Prometheus, Grafana, Alertmanager, Terraform (AWS), GitHub Actions
+- **Código e scripts:** PowerShell, Bash, JavaScript, TypeScript, React, Redux Toolkit, Git
 
-### Stack Principal
+## Projetos públicos
 
-| Categoria | Tecnologias e Ferramentas |
-| :--- | :--- |
-| **Sistemas & Diretórios** | Windows, Linux, Active Directory, Samba (SMB/CIFS) |
-| **Redes & Diagnóstico** | TCP/IP, DNS, DHCP, Switches, Roteadores, Wi-Fi, `ping`, `tracert`, `ipconfig`, `testparm` |
-| **Cloud, Containers & Observabilidade** | Docker, Docker Compose, Prometheus, Grafana, Alertmanager, Terraform (AWS), GitHub Actions |
-| **Scripts & Código** | PowerShell, Bash, JavaScript, TypeScript, React, Redux Toolkit, HTML5, CSS3, Git |
+- [monitoramento-infra-stack](https://github.com/EnricoTMC/monitoramento-infra-stack): lab de monitoramento em Docker Compose com Prometheus, Grafana, Alertmanager e exporters.
+- [cloud-terraform-vpc-lab](https://github.com/EnricoTMC/cloud-terraform-vpc-lab): lab modular de Terraform na AWS (VPC, subnets públicas e privadas, Security Groups e S3 privado).
+- [infra-diagnostico-toolkit](https://github.com/EnricoTMC/infra-diagnostico-toolkit): scripts em PowerShell e Bash que uso para diagnóstico de rede/sistema, auditoria de AD e backup, além de anotações de lab.
+- [kanban](https://github.com/EnricoTMC/kanban): quadro Kanban em React + Redux Toolkit com múltiplas sprints, drag-and-drop, filtros e salvamento no navegador.
 
----
+## Contato
 
-### Projetos em Destaque (Portfólio)
-- **[monitoramento-infra-stack](https://github.com/EnricoTMC/monitoramento-infra-stack):** stack completa de observabilidade em Docker Compose (Prometheus, Grafana com dashboard provisionado, Alertmanager, Node Exporter e Blackbox Exporter) com CI validando `promtool`, `amtool` e ShellCheck.
-- **[cloud-terraform-vpc-lab](https://github.com/EnricoTMC/cloud-terraform-vpc-lab):** Infraestrutura como Código (IaC) modular na AWS com Terraform — VPC, sub-redes públicas/privadas em 2 AZs, Security Groups (menor privilégio), S3 privado criptografado e CI automático.
-- **[infra-diagnostico-toolkit](https://github.com/EnricoTMC/infra-diagnostico-toolkit):** scripts em PowerShell e Bash para diagnóstico de estações/redes, auditoria Active Directory, backup rotativo Linux, lab Docker Samba e guias práticos.
-- **[kanban](https://github.com/EnricoTMC/kanban):** quadro Kanban ágil em React + Redux Toolkit com múltiplas sprints, drag-and-drop, filtros, `localStorage`, testes unitários e CI.
-
----
-
-### Contato
-- **LinkedIn:** [linkedin.com/in/enrico-tafnes](https://www.linkedin.com/in/enrico-tafnes)
-- **E-mail:** enrico.tmc@gmail.com
-- **Localização:** Americana, SP – Brasil
+- LinkedIn: [linkedin.com/in/enrico-tafnes](https://www.linkedin.com/in/enrico-tafnes)
+- Email: enrico.tmc@gmail.com
