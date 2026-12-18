@@ -1,15 +1,14 @@
 # Olá, eu sou o Enrico Táfnes
 
-Estudante em fase final de **Sistemas de Informação** (FAM – Faculdade de Americana) com atuação prática em **Suporte Técnico N1 e Infraestrutura de TI**, combinando troubleshooting corporativo, redes, ambientes híbridos **Windows/Linux** e desenvolvimento de software.
+Estudante em fase final de **Sistemas de Informação** (FAM – Faculdade de Americana) com atuação prática em **Suporte Técnico N1 e Infraestrutura de TI**, focado em evolução contínua para **Infraestrutura Corporativa, Observabilidade, Cloud e DevOps**.
 
 ---
 
 ### Áreas de Atuação e Interesse
 - **Infraestrutura e Suporte Técnico (N1/N2):** gestão e triagem de chamados, acesso remoto, manutenção de estações, backup e documentação de processos (fundamentos de ITIL).
-- **Redes e Conectividade:** TCP/IP, DNS, DHCP, roteadores, switches, Wi-Fi, cabeamento e diagnóstico em camadas (`ping`, `ipconfig`, `tracert`).
-- **Servidores e Acessos:** Active Directory (contas, grupos e menor privilégio), Linux (CLI) e compartilhamento de arquivos via Samba (SMB/CIFS).
-- **Desenvolvimento e Automação:** scripts em PowerShell/Bash e aplicações web com JavaScript, TypeScript e React.
-- **Evolução contínua:** Cloud Computing, Virtualização (VMware), Automação de Infraestrutura e Segurança da Informação.
+- **Redes e Servidores:** TCP/IP, DNS, DHCP, roteadores, switches, Active Directory (menor privilégio), Linux (CLI) e compartilhamento via Samba (SMB/CIFS).
+- **Cloud, Observabilidade e Automação:** Docker Compose, Prometheus, Grafana, Alertmanager, Terraform (AWS IaC), GitHub Actions (CI) e scripts em PowerShell/Bash.
+- **Desenvolvimento Web:** JavaScript, TypeScript, React e Redux Toolkit.
 
 ---
 
@@ -19,14 +18,16 @@ Estudante em fase final de **Sistemas de Informação** (FAM – Faculdade de Am
 | :--- | :--- |
 | **Sistemas & Diretórios** | Windows, Linux, Active Directory, Samba (SMB/CIFS) |
 | **Redes & Diagnóstico** | TCP/IP, DNS, DHCP, Switches, Roteadores, Wi-Fi, `ping`, `tracert`, `ipconfig`, `testparm` |
-| **Scripts & Código** | PowerShell, Bash, JavaScript, TypeScript, React, HTML5, CSS3, Git |
-| **Suporte & Ferramentas** | AnyDesk, Microsoft 365, ITIL (fundamentos), VMware (noções) |
+| **Cloud, Containers & Observabilidade** | Docker, Docker Compose, Prometheus, Grafana, Alertmanager, Terraform (AWS), GitHub Actions |
+| **Scripts & Código** | PowerShell, Bash, JavaScript, TypeScript, React, Redux Toolkit, HTML5, CSS3, Git |
 
 ---
 
-### Projetos em Destaque
-- **[infra-diagnostico-toolkit](https://github.com/EnricoTMC/infra-diagnostico-toolkit):** scripts em PowerShell e Bash para diagnóstico rápido de redes, estações Windows e servidores Linux/Samba, além de guias práticos de troubleshooting e Active Directory.
-- **[kanban](https://github.com/EnricoTMC/kanban):** quadro Kanban ágil com gestão de múltiplas sprints, drag-and-drop (`@hello-pangea/dnd`) e gerenciamento de estado global com React e Redux Toolkit.
+### Projetos em Destaque (Portfólio)
+- **[monitoramento-infra-stack](https://github.com/EnricoTMC/monitoramento-infra-stack):** stack completa de observabilidade em Docker Compose (Prometheus, Grafana com dashboard provisionado, Alertmanager, Node Exporter e Blackbox Exporter) com CI validando `promtool`, `amtool` e ShellCheck.
+- **[cloud-terraform-vpc-lab](https://github.com/EnricoTMC/cloud-terraform-vpc-lab):** Infraestrutura como Código (IaC) modular na AWS com Terraform — VPC, sub-redes públicas/privadas em 2 AZs, Security Groups (menor privilégio), S3 privado criptografado e CI automático.
+- **[infra-diagnostico-toolkit](https://github.com/EnricoTMC/infra-diagnostico-toolkit):** scripts em PowerShell e Bash para diagnóstico de estações/redes, auditoria Active Directory, backup rotativo Linux, lab Docker Samba e guias práticos.
+- **[kanban](https://github.com/EnricoTMC/kanban):** quadro Kanban ágil em React + Redux Toolkit com múltiplas sprints, drag-and-drop, filtros, `localStorage`, testes unitários e CI.
 
 ---
 
