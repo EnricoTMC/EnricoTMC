@@ -13,6 +13,8 @@ No dia a dia lido com atendimento a usuários, redes, Active Directory, Windows 
 
 ## Projetos públicos
 
+- [tc8-energia](https://github.com/EnricoTMC/tc8-energia): site institucional em React + TypeScript + Vite para empresa de engenharia elétrica, montagem de painéis, automação industrial, SPDA e laudos ([preview](https://tc8-energia.vercel.app/)).
+- [house-of-lattafa](https://github.com/EnricoTMC/house-of-lattafa): comparador automatizado de perfumes árabes originais em lojas verificadas, feito em React + TypeScript + Vite com atualização de preços via GitHub Actions.
 - [monitoramento-infra-stack](https://github.com/EnricoTMC/monitoramento-infra-stack): lab de monitoramento em Docker Compose com Prometheus, Grafana, Alertmanager e exporters.
 - [cloud-terraform-vpc-lab](https://github.com/EnricoTMC/cloud-terraform-vpc-lab): lab modular de Terraform na AWS (VPC, subnets públicas e privadas, Security Groups e S3 privado).
 - [infra-diagnostico-toolkit](https://github.com/EnricoTMC/infra-diagnostico-toolkit): scripts em PowerShell e Bash que uso para diagnóstico de rede/sistema, auditoria de AD e backup, além de anotações de lab.
